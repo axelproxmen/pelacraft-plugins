@@ -1,0 +1,12 @@
+name: PelaJobs
+version: 0.1.0
+api-version: '1.21'
+main: uy.pelacraft.publico.PelaJobs
+softdepend: [Vault, VaultUnlocked, AuthMe]
+commands:
+  trabajos:
+    description: Consultar encargos de trabajo
+  misiones:
+    description: Consultar misiones diarias, semanales y mensuales
+  banco:
+    description: Consultar saldo y premios recibidos en PelaJobs

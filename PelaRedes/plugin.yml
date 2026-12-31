@@ -1,0 +1,10 @@
+name: PelaRedes
+version: 1.0.0
+main: uy.pelacraft.redes.PelaRedes
+api-version: '1.21'
+loadbefore: [DiscordSRV]
+commands:
+  discord:
+    description: Invitación al Discord de Pelacraft
+  redes:
+    description: Enlaces oficiales de Pelacraft

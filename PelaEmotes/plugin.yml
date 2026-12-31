@@ -1,0 +1,8 @@
+name: PelaEmotes
+version: 0.1.0
+main: uy.pelacraft.publico.PelaEmotes
+api-version: '1.21'
+commands:
+  emotes:
+    description: Abrí los gestos de Pelacraft
+    aliases: [saludar, aplaudir, llorar, reir, corazon, celebrar]

@@ -1,0 +1,8 @@
+build/
+*.jar
+*.db*
+*.sqlite*
+.env*
+*.log
+.idea/
+.vscode/

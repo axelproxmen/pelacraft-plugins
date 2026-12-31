@@ -1,0 +1,9 @@
+name: PelaRanks
+version: 0.1.0
+api-version: '1.21'
+main: uy.pelacraft.publico.PelaRanks
+commands:
+  rangos:
+    description: Consultar las diez etapas
+  perfil:
+    description: Ver el perfil de un jugador conectado

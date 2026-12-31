@@ -1,0 +1,12 @@
+# PelaStore 0.6 · Solo simulación. No admite comandos de entrega ni pagos.
+# Sin el lanzador del laboratorio, /tienda abre la demo pública.
+# Aplicá estos ajustes con /pelastore recargar.
+prefijo: "PelaStore"
+# Entre 3 y 120 segundos
+intervalo: 5
+# Tiempo entre dos códigos de un mismo jugador. Entre 10 y 300 segundos
+espera: 30
+# Podés pausar solo la cola local sin desactivar /tienda ni /vincular.
+procesar: true
+# Si PlaceholderAPI está instalado, publica %pelastore_estado% y %pelastore_tienda%.
+placeholders: true

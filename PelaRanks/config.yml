@@ -1,0 +1,64 @@
+# Vista previa. Los costos en Pelacoins se pueden ajustar antes de habilitar ascensos.
+etapas:
+  - Los Orígenes
+  - La Supervivencia
+  - La Expedición
+  - La Conquista
+  - La Nobleza
+  - El Imperio
+  - El Despertar
+  - La Leyenda
+  - La Ascensión
+  - La Divinidad
+# Nombre | minutos activos acumulados | costo individual propuesto | color
+rangos:
+  - "Forastero|0|0|#8cbc47"
+  - "Recolector|15|2|#9ac45e"
+  - "Campesino|45|4|#a9cd75"
+  - "Cazador|90|8|#b7d58c"
+  - "Superviviente|180|11|#c6dea3"
+  - "Leñador|240|12|#16a458"
+  - "Minero|300|13|#33af6d"
+  - "Artesano|360|14|#50bb82"
+  - "Herrero|480|16|#6dc697"
+  - "Pionero|600|20|#8bd2ac"
+  - "Viajero|720|25|#3cb3da"
+  - "Aventurero|900|30|#54bddf"
+  - "Explorador|1080|35|#6dc6e3"
+  - "Cartógrafo|1260|40|#85d0e8"
+  - "Descubridor|1500|45|#9ed9ed"
+  - "Recluta|1740|50|#e9493f"
+  - "Soldado|1980|55|#ec6057"
+  - "Guerrero|2280|65|#ef776f"
+  - "Gladiador|2640|75|#f18d87"
+  - "Conquistador|3000|80|#f4a49f"
+  - "Escudero|3360|85|#517ddd"
+  - "Caballero|3720|90|#678de1"
+  - "Templario|4140|100|#7d9ee6"
+  - "Paladín|4620|110|#92aeea"
+  - "Noble|5100|115|#a8beee"
+  - "Barón|5580|120|#e4a42b"
+  - "Conde|6060|130|#e7af46"
+  - "Duque|6600|140|#ebbb60"
+  - "Rey|7200|150|#eec67b"
+  - "Emperador|7800|160|#f2d295"
+  - "Aprendiz arcano|8400|165|#9655dc"
+  - "Alquimista|9060|170|#a36ae0"
+  - "Hechicero|9780|180|#b080e5"
+  - "Archimago|10560|190|#bd95e9"
+  - "Maestro arcano|11400|195|#cbaaee"
+  - "Héroe|12240|200|#0bbdb1"
+  - "Campeón|13140|220|#2ac5bb"
+  - "Matadragones|14100|240|#48cec5"
+  - "Guardián eterno|15120|260|#67d6ce"
+  - "Leyenda|16200|280|#85ded8"
+  - "Trascendente|17280|280|#de65b0"
+  - "Astral|18420|290|#e278ba"
+  - "Celestial|19620|300|#e68cc4"
+  - "Semidiós|20880|310|#ea9fce"
+  - "Titán|22200|320|#efb2d8"
+  - "Inmortal|23520|340|#ffbe40"
+  - "Deidad|24960|370|#ffc658"
+  - "Primordial|26520|410|#ffce70"
+  - "Omnipotente|28200|460|#ffd688"
+  - "ETERNO|30000|520|#ffdfa0"

@@ -1,0 +1,4 @@
+# Solo activar en un servidor de prueba con economía Vault verificada.
+# En modo de vista previa se pueden consultar los objetivos sin transferir saldo.
+acreditar: false
+zona: "America/Montevideo"

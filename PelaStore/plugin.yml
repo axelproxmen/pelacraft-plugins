@@ -1,0 +1,33 @@
+name: PelaStore
+version: 0.9.0-sim
+main: uy.pelacraft.PelaStore
+api-version: '1.21'
+depend: [AuthMe, floodgate]
+softdepend: [PlaceholderAPI, LuckPerms, Geyser-Spigot, TAB, SkinsRestorer, PelaClanes, Essentials]
+commands:
+  colornick:
+    description: Elegí el color del nombre
+  colorchat:
+    description: Elegí el color de tus mensajes
+  mitag:
+    description: Personalizá tu etiqueta de hasta ocho caracteres
+  cosmeticos:
+    description: Elegir o quitar un efecto en el ensayo local
+  tienda:
+    description: Abre la tienda de demostración de Pelacraft
+    permission: pelastore.tienda
+  pelastore:
+    description: Diagnóstico y configuración de PelaStore
+    permission: pelastore.admin
+    usage: /pelastore estado | probar | recargar
+  vincular:
+    description: Genera un código de vinculación para PelaStore en pruebas
+    usage: /vincular
+    permission: pelastore.vincular
+permissions:
+  pelastore.admin:
+    default: op
+  pelastore.tienda:
+    default: true
+  pelastore.vincular:
+    default: true

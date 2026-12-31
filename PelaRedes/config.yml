@@ -1,0 +1,6 @@
+discord: "https://discord.gg/UzFyMkZVnZ"
+minutos: 30
+# Agregá una línea por red, con dos espacios delante del nombre.
+# Ejemplo de formato en la sección redes
+#   Nombre: "https://example.com/perfil"
+redes: {}
