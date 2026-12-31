@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="44" viewBox="0 0 252 44" role="img" aria-labelledby="title">
+  <title id="title">Apoyá a Pelacraft en Ko-fi</title>
+  <rect width="252" height="44" rx="8" fill="#ffad55"/>
+  <path fill="#341d18" transform="translate(14 13) scale(2)" d="M1 0h3v1h1v1h1V1h1V0h3v1h1v4h-1v1H9v1H8v1H7v1H6v1H5V9H4V8H3V7H2V6H1V5H0V1h1z"/>
+  <path fill="#ff5845" transform="translate(14 13) scale(2)" d="M1 1h3v1h1v1h1V2h1V1h3v4H9v1H8v1H7v1H6v1H5V8H4V7H3V6H2V5H1z"/>
+  <path fill="#fff" d="M18 17h4v2h-2v2h-2z"/>
+  <text x="144" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#29190e">Apoyá a Pelacraft en Ko-fi</text>
+</svg>

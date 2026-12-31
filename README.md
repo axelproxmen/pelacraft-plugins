@@ -12,6 +12,12 @@
 | [PelaJobs](PelaJobs) | Trabajos, misiones, historial de premios y consulta de saldo | 0.1.0 · acreditaciones apagadas |
 | [PelaStore](PelaStore) | Tienda en modo catálogo y puente de simulación local | 0.9.0-sim |
 
+## Apoyá el proyecto
+
+Si te gustan los plugins, podés [ayudar a financiar su desarrollo en Ko-fi](https://ko-fi.com/pelacraft). Los aportes son voluntarios y no dan ventajas en el servidor.
+
+[![Apoyá a Pelacraft en Ko-fi](.github/ko-fi.svg)](https://ko-fi.com/pelacraft)
+
 ## Compilar
 
 Probado con JDK 25, Node.js 26 y las bibliotecas de un Paper 26.3 ya inicializado. Se necesitan java, javac y jar en el PATH. Usá una carpeta de ensayo. El script lee las bibliotecas del servidor y genera los archivos en build/. No instala plugins ni arranca Paper.
